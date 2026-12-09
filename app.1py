@@ -1,4 +1,5 @@
 import streamlit as st
+import random
 
 st.title("Movie Picker")
 st.write("Find something to watch tonight!") 
@@ -9,10 +10,10 @@ genre=st.selectbox(
 )
 movies = {
     "Comedy": [
-        "The Proposal"
+        "The Proposal",
         "13 Going on 30",
         "She’s the Man",
-        'Easy A",
+        "Easy A",
         "The House Bunny",
         "17 Again",
         "What a Girl Wants",
@@ -36,13 +37,13 @@ movies = {
         "Quiz lady",
         "The spy who dumped me",
         "Booksmart"
-    ]
+    ],
     
     "Romance": [
         "Love, Rosie",
         "The Hating Game",
         "What’s Your Number?",
-        "The Kissing Booth»,
+        "The Kissing Booth",
         "The First Time",
         "Anyone But You",
         "The Map of Tiny Perfect Things",
@@ -67,7 +68,7 @@ movies = {
         "A Perfect Pairing",
         "Love at First Sight",
         "The In Between"
-    ]
+    ],
     
     "Mystery" : [
         "Death on the Nile",
@@ -100,14 +101,14 @@ movies = {
         "Secret Window",
         "The Loft",
         "The Call"
-    ]
+    ],
 
     "Drama" : [
         "The Fault in Our Stars",
         "Me Before You",
         "The Pursuit of Happyness",
         "The Shawshank Redemption",   
-        "The Green Mile”,
+        "The Green Mile",
         "The Whale",
         "The Social Network",
         "A Star Is Born",
@@ -120,21 +121,21 @@ movies = {
         "Lady Bird",
         "Marriage Story",
         "The Father",
-        "Beautiful Boy”,
+        "Beautiful Boy",
         "All the Bright Places",
         "The Last Song",
         "The Book Thief",
         "The Imitation Game",
-        “The Curious Case of Benjamin Button”,
+        “The Curious Case of Benjamin Button",
         "The Hate U Give",
         "Atonement",
         "The Reader",
         "The Impossible",
         "The Last Black Man in San Francisco",
-        "The Life of Chuck”
+        "The Life of Chuck",
         "The Road",
         "The Descendants"
-    ]
+    ],
 
     "Fantasy" : [
         "The House with a Clock in Its Walls",
@@ -171,6 +172,6 @@ movies = {
 }
 
 if st.button("PICK A MOVIE") :
-   selected_movie = random.choice(movie[genre])
-   st.success(f"Your movie for tonight: {selected_movie}")
+    selected_movie = random.choice(movies[genre])
+    st.success(f"Your movie for tonight: {selected_movie}")
         
